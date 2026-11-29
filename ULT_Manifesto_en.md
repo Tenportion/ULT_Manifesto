@@ -415,6 +415,23 @@ And the concept of Tao in Taoism is even less consistent with the findings of sc
 Apart from religion, one should not hold any other faiths, such as atheism or Marxism; no ism is the absolute truth, and once as a **faith**, it can lead people to extremism.  
 Why did so many people believe in Marxism and fight for it back then? Because it was highly inflammatory, promising a so-called perfect future and targeting the pain points of the majority.  
 Marxism also includes the idea that after a revolution succeeds, there will be no national borders and unification will be achieved; however, in an era of advanced technology, the path of armed struggle will ultimately lead to the doom for everyone.
+### 3.4.Strict Regulation of Technologies that Pose Significant Potential Risks to Human Society
+The argument of the ULT theory has always been that **the security of human society is above efficiency and fairness**.  
+However, in the case of divided countries, they will compete to every extent and compete for each other's livelihoods, leaving them with no choice but to choose between efficiency and fairness.  
+Seeking internal fairness results in losing efficiency and losing livelihoods to other countries; seeking efficiency means losing fairness. Although the winners of international competition lose much fairness, the growth and prosperity brought by taking and smashing other countries' livelihoods can mask most of the problems.  
+However, losing out in international competition despite a lack of fairness is unacceptable; it leads to frequent problems. Whether choosing efficiency or fairness, it is hard to keep secure.  
+The wins achieved by the winners in international competition come at a tremendous cost, and they cannot maintain their win forever. Once they suffer even a minor setback in international competition, even if it’s just a slowdown in growth, it becomes insufficient to conceal the various problems that were previously masked. they are also struggling to hold on.  
+The ideal situation naturally have both efficiency and fairness, meaning a balance between the two. However, in the context of international competition, many countries have no choice but to lean heavily toward one or the other (with most opting for efficiency). Under such circumstances, it is difficult for decision-makers to take all factors into account, and prioritizing either competition or fairness may override rationality.  
+**Only after achieving unity and unification, it would be easy to strike a balance between efficiency and fairness, and reduce the negative consequences of inefficiency or unfairness.**
+
+**Many new technologies are Pandora's boxes, bringing the allure of huge benefits but also significant risks.**  
+**Such as nuclear energy, AI, and robotics. I advocate for strict regulation of technologies like these that pose significant potential risks.**  
+Currently, countries cannot strictly regulate AI and robotics, because strict regulation inevitably affects their development efficiency and puts them at a disadvantage in international competition.  
+As mentioned in the previous paragraph, in the face of international competition, they have no choice but to allow the reckless proliferation of highly efficient new technologies.  
+But such development comes at a cost: unregulated nuclear energy could lead to a devastating nuclear explosion, and unregulated AI and robotics pose risks such as economic collapse or intellectual machine crises.  
+The Pandora's technology box without strict regulation is a great risk factor for destroying human society outside of war. It may directly destroy or indirectly destroy by intensifying conflicts through economic collapse.
+
+
 ## Appendix A: Examples
 ### A.1.Soviet Nuclear Submarine in the Cuban Missile Crisis
 During the Cuban Missile Crisis in the Cold War, the United States and the Soviet Union began a high-risk military confrontation.  
