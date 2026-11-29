@@ -428,7 +428,7 @@ The ideal situation naturally have both efficiency and fairness, meaning a balan
 **Such as nuclear energy, AI, and robotics. I advocate for strict regulation of technologies like these that pose significant potential risks.**  
 Currently, countries cannot strictly regulate AI and robotics, because strict regulation inevitably affects their development efficiency and puts them at a disadvantage in international competition.  
 As mentioned in the previous paragraph, in the face of international competition, they have no choice but to allow the reckless proliferation of highly efficient new technologies.  
-But such development comes at a cost: unregulated nuclear energy could lead to a devastating nuclear explosion, and unregulated AI and robotics pose risks such as economic collapse or intellectual machine crises.  
+But such development comes at a cost: unregulated nuclear energy could lead to a devastating nuclear explosion, and unregulated AI and robotics pose risks such as economic collapse or intelligent machine crises.  
 The Pandora's technology box without strict regulation is a great risk factor for destroying human society outside of war. It may directly destroy or indirectly destroy by intensifying conflicts through economic collapse.
 
 
