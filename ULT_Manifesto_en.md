@@ -396,6 +396,25 @@ The public chooses to support the politicians whose proposition set best aligns 
 Banning parties and not following any ism doctrine does not mean banning all isms.  
 Although these isms(broadly including the ULT theory) have historical limitations, we should not completely dismiss them; rather, they can all serve as points of reference, allowing us to take the best from them and discard the worst.  
 Many people are trapped in the mental habit of ism packaging. For example, if someone opposes capitalists exploiting working people without limits, many people will think the person is a Marxist; but another day, when that person proposes a claim that does not conform to Marxism, those people will say the one reads Marxism half-baked, lacks of firm thinking, or have betrayed Marxism and is heretical. The problem is that the one may not actually be a Marxist at all but only referenced parts of Marxism. The fact that Marx also employed [Hegel’s](https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel) [dialectic](https://en.wikipedia.org/wiki/Dialectic) does not mean he belonged to the Hegelian school of philosophy.
+### 3.3.Banning Religion and Faith
+Throughout history, religion has played many significant roles but also brought many problems, making it a classic double-edged sword.  
+Religion can comfort people, provide them with spiritual solace, and help ease social conflicts.
+
+However, it also brought endless conflicts. Judaism, Christianity, and Islam, which all developed from ancient Judaism, became hostile to each other, and the various branches of Christianity and Islam also had many hostile conflicts. A significant portion of history's wars were instigated by religion, and even led to terrorism.  
+The Inquisition and Crusades in the Middle Ages, as well as the modern Islamic Jihad, are all profound disasters brought by religion.  
+Religion causes people to abandon rational thinking and fall into faith fanaticism. Although it can relieve much of the anguish brought by the real world, its unreasonable rules and the suffering of war far outweigh relief. Many religions even directly label their non-believers as demons, which is highly exclusive and compulsive.  
+Don’t say that only applies to part of religions while Buddhism and Taoism are peaceful religions that don’t provoke conflict. That shows a lack of understanding of history, such as [Ashoka](https://en.wikipedia.org/wiki/Ashoka) and the [White Lotus Sect](https://en.wikipedia.org/wiki/White_Lotus_Societies).  
+Throughout history, religious organizations in most countries have never paid taxes to the government, placing a burden on working people and taxpayers.
+
+I'm not denying the existence of God; I think that at this stage we have no way of proving whether the world is material or ideal.  
+However, even if there is God, a Creator, or some similar entity, anyone familiar with the history of the world’s religions and the basics of cosmology can fairly easily reach a conclusion: even if God exists, it certainly isn’t a humanlike deity like Jehovah, Buddha, the Jade Emperor, Odin, or Zeus, as imagined by early humans.  
+And the concept of Tao in Taoism is even less consistent with the findings of scientific inquiry. You could say that some aspects of Taoism make sense, but as I’ve said before, just because you agree with a certain part of a ism doesn’t mean you have to accept the whole.
+
+**Religions generally assume the existence of a god or origin without sufficient evidence, and then deceive the living into following their precepts by offering empty promises of rewards in the afterlife or heaven.**  
+**Although banning religion may make it difficult for some people to find spiritual solace, the united unified government should soothe the people’s hearts through tangible welfare rather than with ethereal empty promises.**  
+Apart from religion, one should not hold any other faiths, such as atheism or Marxism; no ism is the absolute truth, and once as a **faith**, it can lead people to extremism.  
+Why did so many people believe in Marxism and fight for it back then? Because it was highly inflammatory, promising a so-called perfect future and targeting the pain points of the majority.  
+Marxism also includes the idea that after a revolution succeeds, there will be no national borders and unification will be achieved; however, in an era of advanced technology, the path of armed struggle will ultimately lead to the doom for everyone.
 ## Appendix A: Examples
 ### A.1.Soviet Nuclear Submarine in the Cuban Missile Crisis
 During the Cuban Missile Crisis in the Cold War, the United States and the Soviet Union began a high-risk military confrontation.  
