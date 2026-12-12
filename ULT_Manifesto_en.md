@@ -473,6 +473,10 @@ As for so-called artists with a history of misconduct, their misdeeds can be man
 
 Similarly, a glorious and great figure should be evaluated objectively, not entirely forbidden to criticize. Some of their great achievements may be sacred, but not everything related to them, and so-called great achievements should be evaluated positively or negatively by different people from different perspectives.  
 If everything associated with a great figure becomes sacrosanct, then there will inevitably be those with ulterior motives who will exploit the situation, tying certain issues to that great figure and irrationally and non-objectively make them lose the freedom to be denied.
+### 3.6.Protecting Diversity
+In virtually every field, diversity is a necessary guarantee for maintaining vitality, keeping the spark alive, and maintaining the ability to withstand risks. Once diversity is lost, many situations leave us with no other options, and we lose the ability to respond flexibly when faced with drastic changes in environmental conditions.  
+Moreover, it expands the public’s range of consumption choices and contributes to humanity’s pursuit of happiness, rather than focusing solely on efficiency. `Being able to freely find unique choices and combinations that suit one’s needs from a diverse array of options` helps foster the public’s happiness.
+Therefore, to sacrifice a small amount of efficiency in order to protect diversity in a comprehensive and multidimensional way.
 ## Appendix A: Examples
 ### A.1.Soviet Nuclear Submarine in the Cuban Missile Crisis
 During the Cuban Missile Crisis in the Cold War, the United States and the Soviet Union began a high-risk military confrontation.  
