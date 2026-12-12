@@ -574,3 +574,9 @@ In this way, strikes spread like a chain reaction to all industries within the e
 Eventually, most industries raised wages, but companies often pass the increased pay onto the prices of their products, causing most goods to rise in price—this is inflation.  
 In the end, everyone’s pay went up over the course of the year, but it seems that purchasing power didn’t increase.  
 This only adds unnecessary turmoil and instability to society.
+#### A.2.3.The Lament of The Dedicated Workers
+Strikes negotiate better labor pay through their potential destruction and impact as leverage.  
+However, some dedicated or introverted individuals do not want to disrupt the results or harmony of their work, so they choose not to strike.  
+Resources available for allocation are limited; strikers receive unplanned additional allocations from companies, so companies cut spending elsewhere to keep them less deviating from the plan.  
+Pay raises originally intended for non-striking workers may consequently be removed from the schedule or postponed.  
+This puts those who work diligently and without causing any fuss at a disadvantage.
