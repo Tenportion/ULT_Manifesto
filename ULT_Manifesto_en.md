@@ -505,6 +505,12 @@ If antibiotics, as a highly effective antibacterial achievement, emerge and vari
 Unethical research like He Jiankui's gene-edited babies should not be completely eradicated, but should be limited to a small scale, with strict government regulation of such special research permits.  
 Often, research tends to focus on practical benefits and efficiency, but many research directions that may seem of little value are still worth exploring; humanity will always need more wisdom and a deeper understanding of the world.  
 Private capital is unlikely to do so; it can basically only be protected by government funding.
+##### 3.6.1.7.Industrial Diversity
+With the advent of CMOS image sensors, the traditional film-camera industry suffered a severe setback; even the former industry leader Kodak followed suit and gradually declined. This outcome was a natural consequence of the prevailing trends.  
+Although it is indeed necessary to phase out outdated productive forces and technologies for the sake of efficiency, this phase-out should apply only to the vast majority; it remains necessary to protect the few remaining obsolete industries.  
+If we always only have the most advanced and efficient products, we will lose the ability to handle certain special application scenarios, and certain seemingly outdated categories will have environmental resilience in space, extreme temperatures, seabeds, and other special environments that current most efficient products cannot match.  
+In a highly developed productive environment, offering people more expensive and less efficient yet uniquely different—such as film cameras—outdated products helps them pursue their own unique happiness.  
+This can basically only be protected through government funding as well.
 ## Appendix A: Examples
 ### A.1.Soviet Nuclear Submarine in the Cuban Missile Crisis
 During the Cuban Missile Crisis in the Cold War, the United States and the Soviet Union began a high-risk military confrontation.  
