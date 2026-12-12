@@ -497,6 +497,14 @@ There’s no need to elaborate on this; the ULT theory supports freedom of speec
 Even if the ULT hopes to unite and unify all humanity and establish a centralized country, this does not mean a unified political system; each region should have its own political system. Multiple dimensions should be diverse: democracy or autocracy, public ownership or private ownership, freedom or command in various fields. The combination of these dimensions forms local political systems. This helps humanity explore and find the political system best suited to the current natural and social environment, but even if the most suitable political system is found, it is still necessary to protect the diversity of political systems in various regions, allowing suitable political systems to occupy a more dominant position globally and be adopted in more places, but also to protect the minority of political systems that still exist in a few places.
 ##### 3.6.1.5.Diversity of Sexual Orientation
 To ensure that all humanity achieves ultimate happiness, people should be free to choose their own sexual orientation, and their freedom of sexual orientation should be respected and protected.
+##### 3.6.1.6.Diversity of Research Directions
+Often, the richness of some research results makes other research directions seem inefficient and lacking research value.  
+For example, after penicillin was introduced, research on bacteriophages seemed to lose its research value, leading many scientists to gradually abandon their work on bacteriophages.  
+However, the emergence of superbugs caused by antibiotic abuse has left most antibiotics helpless, and people realized that phages can do something antibiotics cannot.  
+If antibiotics, as a highly effective antibacterial achievement, emerge and various antibacterial research directions continue to flourish, many humans tormented and killed by superbugs might be more easily cured and enjoy a happy life.  
+Unethical research like He Jiankui's gene-edited babies should not be completely eradicated, but should be limited to a small scale, with strict government regulation of such special research permits.  
+Often, research tends to focus on practical benefits and efficiency, but many research directions that may seem of little value are still worth exploring; humanity will always need more wisdom and a deeper understanding of the world.  
+Private capital is unlikely to do so; it can basically only be protected by government funding.
 ## Appendix A: Examples
 ### A.1.Soviet Nuclear Submarine in the Cuban Missile Crisis
 During the Cuban Missile Crisis in the Cold War, the United States and the Soviet Union began a high-risk military confrontation.  
