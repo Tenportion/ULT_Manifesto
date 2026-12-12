@@ -580,3 +580,9 @@ However, some dedicated or introverted individuals do not want to disrupt the re
 Resources available for allocation are limited; strikers receive unplanned additional allocations from companies, so companies cut spending elsewhere to keep them less deviating from the plan.  
 Pay raises originally intended for non-striking workers may consequently be removed from the schedule or postponed.  
 This puts those who work diligently and without causing any fuss at a disadvantage.
+#### A.2.4.The Revelry of The Hijacker
+The more potentially destructive the strike, the greater the bargaining chips in negotiations.  
+If strikes are permitted by the system, then those potentially destructive or even minimally contributory jobs, such as those who manage the switches of city's power system,  
+They might recklessly hijack their jobs to threaten society and claim unreasonable wages.  
+A job is just to operate a simple switch, but that switch is important enough that the one can get paid by hijacking and even secure the position.  
+Simply because of the indulgence of the system, the one won’t lose the job for going on strike, so he can act without any restraint.
