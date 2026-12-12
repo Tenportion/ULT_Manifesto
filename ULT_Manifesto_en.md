@@ -495,6 +495,8 @@ Besides vegetarianism and meat, various dietary habits also deserve protection a
 There’s no need to elaborate on this; the ULT theory supports freedom of speech, and it is also relevant to the various reasons mentioned earlier. This ensures that humanity has a sufficient number of paths to choose from and can make practical choices based on different natural and social environments.
 ##### 3.6.1.4.Diversity of Political Systems
 Even if the ULT hopes to unite and unify all humanity and establish a centralized country, this does not mean a unified political system; each region should have its own political system. Multiple dimensions should be diverse: democracy or autocracy, public ownership or private ownership, freedom or command in various fields. The combination of these dimensions forms local political systems. This helps humanity explore and find the political system best suited to the current natural and social environment, but even if the most suitable political system is found, it is still necessary to protect the diversity of political systems in various regions, allowing suitable political systems to occupy a more dominant position globally and be adopted in more places, but also to protect the minority of political systems that still exist in a few places.
+##### 3.6.1.5.Diversity of Sexual Orientation
+To ensure that all humanity achieves ultimate happiness, people should be free to choose their own sexual orientation, and their freedom of sexual orientation should be respected and protected.
 ## Appendix A: Examples
 ### A.1.Soviet Nuclear Submarine in the Cuban Missile Crisis
 During the Cuban Missile Crisis in the Cold War, the United States and the Soviet Union began a high-risk military confrontation.  
