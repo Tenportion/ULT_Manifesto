@@ -559,3 +559,12 @@ There are several very high risk points in the process as follows:
 
 It can be seen that the result of no nuclear war breaking out in the end is the result of the multiplication of many small probabilities. Perhaps in most parallel universes in quantum mechanics, mankind has long been destroyed by nuclear war.
 ### A.2.Unreasonable Distribution Caused by Strikes
+#### A.2.1.The Establisher-Maintainer Model
+For quite a few systems, the staff behind them can generally be divided into two categories: establishers and maintainers.  
+Establishers include software designers and developers, or road and bridge designers and construction teams, as well as designers of military systems and facilities.  
+Generally speaking, the establishers are responsible only for the initial establishment and subsequent repairs and complex maintenance, while the maintainers are responsible for the operation and basic maintenance of a system throughout its entire lifecycle.  
+Strikes by establishers only affect the delivery of increments, while strikes by maintainers threaten the normal functioning of the entire stock.  
+For example, software system establishers' strike only affect the design and development of new features and bug fixes, while maintainers' strike directly impact the normal operation of the entire software system.  
+However, the most valuable and challenging part of a system is often its establishment work. Its maintenance tasks are usually less technical, with many more personnels who are competent. If a software is written very well, the barrier to entry for using it is very low.  
+But strikes by maintainers have a greater impact and are easier to gain rights, whereas strikes by establishers who work harder and contribute more are harder to be taken seriously due to their smaller impact.  
+These would cause the distribution pattern to evolve in an unreasonable direction.
