@@ -568,3 +568,9 @@ For example, software system establishers' strike only affect the design and dev
 However, the most valuable and challenging part of a system is often its establishment work. Its maintenance tasks are usually less technical, with many more personnels who are competent. If a software is written very well, the barrier to entry for using it is very low.  
 But strikes by maintainers have a greater impact and are easier to gain rights, whereas strikes by establishers who work harder and contribute more are harder to be taken seriously due to their smaller impact.  
 These would cause the distribution pattern to evolve in an unreasonable direction.
+#### A.2.2.The Strike-Inflation Cycle
+The success of a strike will lead to increased wages in the industry. Even if workers in other industries think the pay is reasonable, they may still feel out of kilter and wonder why they won't raise wages just because they don't make a fuss, so they tend to strike to raise wages.  
+In this way, strikes spread like a chain reaction to all industries within the economic cycle.  
+Eventually, most industries raised wages, but companies often pass the increased pay onto the prices of their products, causing most goods to rise in price—this is inflation.  
+In the end, everyone’s pay went up over the course of the year, but it seems that purchasing power didn’t increase.  
+This only adds unnecessary turmoil and instability to society.
