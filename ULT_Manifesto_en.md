@@ -519,6 +519,34 @@ We cannot ban people from eating all meat in the name of protecting biodiversity
 Nor can we, in the name of protecting sexual orientation diversity and freedom, grant absurd privileges to sexual minorities as the U.S. Democratic Party has done. Such as allowing teachers to incite emotionally immature students to undergo gender transition while stripping intervening guardians of their parental rights; permitting a minority to monopolize restrooms intended for the vast majority; or allowing biologically male individuals who identify as women to commit rape with impunity, and so on. These privileges are so heinous that their evils are too numerous to list. Protecting diversity in sexual orientation simply requires granting them equality, freedom, and respect.  
 Nor should most funding be allocated to inefficient directions in order to protect research diversity.  
 Nor should we, in the name of protecting industrial diversity, allow a small number of people engaged in outdated industries to receive salaries far exceeding what is socially reasonable. Although government funding are the only way to provide such protection, we should determine the salary levels for other jobs with similar work intensity and entry barriers, take the mode, and set the salaries slightly below that level. In this way, there will still be people willing to do this work, though they won’t earn as much as those in more advanced and efficient industries. If the government only focuses heavily on protection while offering salaries far beyond the socially reasonable level, and since protecting industrial diversity does not require much output, such jobs will not be abundant, resulting in scarce, high-paying jobs that can easily be alienated into positions only for those with connections and good births. This not only wastes taxpayers' money but is also detrimental to social fairness.
+### 3.7.Ensure Protection Rather Than Going on Strike
+Strikes are a form of struggle in which the working class stops working to resist exploitation and oppression in the struggle for power.  
+Its earliest recorded origins date back to the ancient Egyptian civilization of the 12th century B.C.  
+For thousands of years, it has been an effective means of struggle for workers and the enslaved classes to fight for their rights, and it has secured many rights for the general public that they were rightfully entitled to.  
+Throughout the vast expanse of history, continuously promoting society toward the ideal of fairness and justice.
+
+However, this is not a reasonable method of distribution; the imperfect systems of the past and the relatively backward level of productive forces left people with almost no choice.  
+Strikes, a highly successful movement, has nearly completed its historical mission. In the ULT theory, which regards the stability and security of human society as paramount, the working class (and the surplus labor in later generations) should not be forced to fight for their power through struggle as before, but should institutionalize the rights and protections that the working class and the unemployed deserve as human beings.  
+Under the theoretical framework of the ULT, the rights and interests of the people do not require nor permit such unconventional and extreme methods to be fought for; rather, even those who do not actively fight for them should be able to obtain their rightful entitlements as fairly as possible.  
+Of course, the public still has the right to fight for its legitimate interests, but it should do so in a more moderate manner.
+
+Although the strikes are unreasonable, they are very effective, so why must them be banned?  
+The vast majority of things are not perfect at first; often, the objective conditions for them to be perfect simply do not exist. Nevertheless, we should also promote their rationalization at the right and appropriate time.  
+Strikes are essentially distribution by making a fuss. The more people in an industry or position cause fusses, the greater the social losses caused by the stoppage, making the strike more likely to succeed, which leads to unreasonable distribution trends.  
+There are many examples to list; see the appendix [Unreasonable Distribution Caused by Strikes](#a2unreasonable-distribution-caused-by-strikes) for details.
+
+Furthermore, in the coming AI era, while AI cannot completely replace human labor, its inherent unique cost advantage will still cause the vast majority of people to lose the value of being exploited.  
+In this situation, a strike by ordinary people won't solve anything.  
+As the majority, unemployed ordinary people need social security transfers brought by the system, not to pray for the very few who still have exploited value to strike for the benefit of the masses, nor for the capitalists who have long since gone to Mars—whose output mostly comes from AI automation devices—to respond to strikes that have no impact on the masses.  
+For the sake of long-term happiness for the general public, please support the efforts of the LUT as soon as possible so that we can work together to build the ideal human society.
+
+The benefits of not having strikes can be seen in China, where strikes are relatively rare.  
+There is no large-scale strike causing shortage of certain products and services that the general public urgently needs.  
+For example, a strike by South Korean doctors could lead to the deterioration of many patients' conditions or even their deaths.  
+For example, strikes in communications and power systems can seriously endanger the safety, production, and convenience of the entire region.
+
+Institutionalizing the protection of workers' rights could draw on the experience of the European Union to a limited extent.  
+The entire supply chain requires that workers' rights be protected at every stage; otherwise, entities will be barred from participating in the supply chain.
 ## Appendix A: Examples
 ### A.1.Soviet Nuclear Submarine in the Cuban Missile Crisis
 During the Cuban Missile Crisis in the Cold War, the United States and the Soviet Union began a high-risk military confrontation.  
@@ -530,3 +558,4 @@ There are several very high risk points in the process as follows:
 4. Although the three decision-makers aboard the nuclear submarine prevented a nuclear war that would have destroyed mankind, the more than 80 crew members who eventually returned to the Soviet Union were all discharged from the military, and the first officer ultimately chose to take his own life. demonstrating that the Soviet Union’s internal policy toward surrender and compromise was one of severe repression, and that decisions made by the leadership would result in collective punishment of ordinary crew members who had no decision-making authority. Under such circumstances, the decision-maker's decision will be involuntary in many cases, and even reasonable decisions may be overturned from the bottom up.
 
 It can be seen that the result of no nuclear war breaking out in the end is the result of the multiplication of many small probabilities. Perhaps in most parallel universes in quantum mechanics, mankind has long been destroyed by nuclear war.
+### A.2.Unreasonable Distribution Caused by Strikes
