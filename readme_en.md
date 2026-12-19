@@ -23,8 +23,6 @@ In short, **if humankind is not united, we will eventually be ruined by civil wa
 
 **[link to main text](./ULT_Manifesto_en.md)**
 
-Branch master need more time to be updated. Please see branch develop for the latest undetermined content.
-
 This book is divided into three parts, unity, stability maintenance and optimization.  
 **Unity** is indispensable, otherwise we will surely be ruined by civil war.  
 **Stability maintenance** is also necessary, otherwise the results of unity will also be destroyed, but the priority is slightly lower.  
