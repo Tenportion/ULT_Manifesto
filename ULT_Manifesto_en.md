@@ -547,6 +547,37 @@ For example, strikes in communications and power systems can seriously endanger 
 
 Institutionalizing the protection of workers' rights could draw on the experience of the European Union to a limited extent.  
 The entire supply chain requires that workers' rights be protected at every stage; otherwise, entities will be barred from participating in the supply chain.
+### 3.8.Trying Gene Therapy
+In 2018, Chinese scientist He Jiankui announced the birth of the world’s first gene-edited babies with HIV immunity, sparking massive ethical controversy worldwide.  
+He was a pioneer of gene-edited babies, but was imprisoned for violating human ethics and the law.  
+At the time, I was still in high school, and I felt that a scientific pioneer shouldn't be treated that way.
+
+At the time, I thought that the development of human society, especially the development of medicine, would free humans from natural selection, and that genetic-related diseases that would inevitably lead to death when society was not yet developed enough would no longer necessarily cause death or leave no descendants.  
+Natural selection has been replaced by social selection; whether a person can more easily achieve prosperity and leave descendants no longer depends on their ability to adapt to the natural world, but rather on the extent to which society needs them. Even those who have not acquired much knowledge can outearn professionals who have mastered vast amounts of advanced knowledge that is not in high demand by society.  
+Or perhaps one is through the family's strong heritage that the one is easier to adapt to society, which is not necessarily related to one's natural adaptability.  
+Under these circumstances, individual humans and the genes they carry are subject to almost no natural selection; however, genetic mutations are widespread and generally do more harm than good. As a result, over time, the human gene pool will deteriorate, and humans will on average become more vulnerable, more prone to disease, more nearsighted, less intelligent, and so on.  
+Therefore, humanity needs to overcome ethical obstacles and develop gene therapy to avoid the crisis of gene pool decline.
+
+That said, now I actually think He Jiankui deserved what he deserved.  
+He was indeed a pioneer in this field, but not because he and his team possess world-leading technology in this area.  
+Rather, it was because he dared break the taboo and took the initiative while other teams were still waiting for compliance.  
+However, nothing is necessarily good or bad. Although he bravely overcame ethical obstacles first, he did trigger the legal red line at the time, and certainly deserved it.  
+Special technologies like this must be regulated and cannot escape official oversight. For specific reasons, refer to chapter [Strict Regulation of Technologies that Pose Significant Potential Risks to Human Society](#34strict-regulation-of-technologies-that-pose-significant-potential-risks-to-human-society).
+
+Why is this chapter called `Trying Gene Therapy` instead of `Comprehensively Advancing Gene Editing`?  
+Because this is a technology with enormous risks in itself, it should be approached with utmost caution.  
+We cannot ignore that the current genome is relatively adaptive formed by billions of years of natural selection, and gene **therapy** should only be voluntarily administered to individuals carrying certain very bad genes when there is sufficient evidence and necessity, prioritizing replacement with the most common of healthy alleles rather than the best alleles.  
+Instead of blindly and arbitrarily replacing genes with natural ones that appear better in the short term or artificially edited ones. Such haphazard and unregulated gene **editing** could pose enormous potential risks.  
+Every living organism is an extremely complex, interlinked, and finely balanced chemical oscillatory machine. Each gene does not act alone; gene interaction and multi-gene inheritance are very common, and arbitrary gene editing can cause significant hidden side effects. This is why it is important to prioritize using major natural normal genes.  
+haphazard replacement would also cause certain genes that appear beneficial to rapidly become dominant in the human gene pool, thereby causing our gene pool to lose its diversity and consequently its ability to withstand risks.  
+Until gene editing becomes universal, its haphazard use is likely to lead to severe inequality: those with greater wealth will be able to freely create perfect offspring and discard failed experiments, while ordinary people will be powerless to do anything about it.
+
+Of course, the previous paragraph is not dogma.  
+At present, it appears that life is more efficient than human-made industrial products in a great many ways.  
+Perhaps in the not-too-distant future, human society will have gained a thorough understanding of the fundamental principles of life functioning on Earth.  
+By then, we might be able to write code to program genes and compile the code into base pair sequences.  
+At that time, it’s possible that the phones and computers people use, the cars they drive, the clothes they wear, the medications they inject, the houses they live in, their furniture and appliances, the pets they keep, and so on, could all be programmed organisms.  
+Of course, it will still need to be standardized and regulated.
 ## Appendix A: Examples
 ### A.1.Soviet Nuclear Submarine in the Cuban Missile Crisis
 During the Cuban Missile Crisis in the Cold War, the United States and the Soviet Union began a high-risk military confrontation.  
@@ -562,6 +593,7 @@ It can be seen that the result of no nuclear war breaking out in the end is the 
 #### A.2.1.The Establisher-Maintainer Model
 For quite a few systems, the staff behind them can generally be divided into two categories: establishers and maintainers.  
 Establishers include software designers and developers, or road and bridge designers and construction teams, as well as designers of military systems and facilities.  
+Maintainers include O&M engineers, toll collectors or security guards, who open and close roads and bridges, or personnel operating facilities within a military system.
 Generally speaking, the establishers are responsible only for the initial establishment and subsequent repairs and complex maintenance, while the maintainers are responsible for the operation and basic maintenance of a system throughout its entire lifecycle.  
 Strikes by establishers only affect the delivery of increments, while strikes by maintainers threaten the normal functioning of the entire stock.  
 For example, software system establishers' strike only affect the design and development of new features and bug fixes, while maintainers' strike directly impact the normal operation of the entire software system.  
