@@ -463,6 +463,121 @@ During this period of growing pains, almost the entire proportion of ordinary pe
 
 Therefore, for ordinary people to avoid the growing pains associated with the development of AI, governments are needed to impose strict regulation on AI and similar technologies that pose significant potential risks. The prerequisite for such strict regulation is for all of humanity to unite and unify to avoid such international competition, thereby ensuring that national governments are not left with no other choice.  
 Strive to achieve unity and unification for all humanity. This way, We don't have to choose efficiency over fairness but have both. Through strict regulation, AI can develop healthily without causing major growing pains or intelligent machine crises. Ordinary people should not be the price of AI's reckless development, and humans should not be tempted by efficiency and replaced by intelligent machines.
+### 3.5.Objectively Focus on The Issue, Not The Person
+In many countries and regions, once a politician is brought down or a public figure’s reputation is ruined, they are effectively socially dead.  
+Their articles, statements, achievements, accomplishments, and works will all become taboo and will no longer be permitted to be discussed publicly.  
+They even issued a public announcement stating that the individual was "suspected of serious violations of laws and discipline", but did not specify which laws or disciplinary rules had been violated. At the same time, they removed all positive or all related content from official media outlets and websites. This leaves the public with no clue as to what actually happened when they try to find out.  
+However, everyone has many facets. Violations of laws and discipline should not be condemned across the board. Even capital crimes should be struck down physically rather than erasing or denying those all related to them. If it arbitrarily dismisses them entirely, it will inevitably cause things that were originally correct or harmless to be implemented to be irrationally discarded simply because they are related to someone.  
+Policies and statements made by a fallen corrupt official that benefit the country and its people should be preserved rather than arbitrarily erased. While his distorted and erroneous policies certainly need to be rectified, they should only be publicly addressed after objective scrutiny. Imagine a discussion, decision-making, or reform in society or government that cites the words or thoughts of a fallen politician. Regardless of its correctness, it can be suppressed through non-objective, non-issue-based means. Many decisions and major discussions can be absurdly dismissed by malicious individuals who use someone's certain problem as entry points to bypass the decision or discussion itself, leaving those holding differing opinions speechless.  
+As for so-called artists with a history of misconduct, their misdeeds can be mandatorily pinned at the top of relevant information platforms indefinitely; however, their past achievements and ongoing work should not be completely erased, as this would unfairly harm the public who enjoy their work and creators who produce derivative works based on it. The evaluation of their artistic works should be left to the public, based on an objective artistic perspective. This does not mean that public figures will be completely unaffected after a scandal breaks. A portion of the public will inevitably and spontaneously boycott their work as a result, while the rest will, to varying degrees, factor this information into their entertainment consumption choices, it cannot be said that there is no impact at all.
+
+Similarly, a glorious and great figure should be evaluated objectively, not entirely forbidden to criticize. Some of their great achievements may be sacred, but not everything related to them, and so-called great achievements should be evaluated positively or negatively by different people from different perspectives.  
+If everything associated with a great figure becomes sacrosanct, then there will inevitably be those with ulterior motives who will exploit the situation, tying certain issues to that great figure and irrationally and non-objectively make them lose the freedom to be denied.
+### 3.6.Protecting Diversity
+In virtually every field, diversity is a necessary guarantee for maintaining vitality, keeping the spark alive, and maintaining the ability to withstand risks. Once diversity is lost, many situations leave us with no other options, and we lose the ability to respond flexibly when faced with drastic changes in environmental conditions.  
+Moreover, it expands the public’s range of consumption choices and contributes to humanity’s pursuit of happiness, rather than focusing solely on efficiency. `Being able to freely find unique choices and combinations that suit one’s needs from a diverse array of options` helps foster the public’s happiness.
+Therefore, to sacrifice a small amount of efficiency in order to protect diversity in a comprehensive and multidimensional way.
+#### 3.6.1.Examples of Diversity
+There is diversity in a great many fields, and most of it is worth protecting.
+##### 3.6.1.1.Biodiversity
+This is probably the diversity that everyone is most familiar with and understands the necessity of protecting it.  
+The greater the diversity of species, the stronger an ecosystem’s resilience to risks; when faced with severe ecological disasters, it is more likely to leave essential other species that are foods or other survival resources various of organisms including humans.  
+Our ecosystem includes pollinators such as butterflies and bees. Suppose there were only one type of pollinator—for example, only butterflies—or, to take it to an extreme, only a single species of butterfly. In that case, that butterfly would occupy nearly the entire ecological niche originally held by pollinators in terms of pollination, leading to a massive population. However, in such a scenario, resilience would be quite low. If they faced a risk of extinction—such as an infection from another organism or unsuitable environmental conditions—there would be a risk of pollinators becoming extinct within the ecosystem. Once pollinators become extinct or their numbers plummet, a vast number of plants that depend on them for reproduction would face catastrophic consequences, and the disappearance of a large number of [primary producers](https://en.wikipedia.org/wiki/Autotroph) within the ecosystem would severely disrupt the survival of numerous organisms higher up the food chain. However, if there are multiple pollinator species, it would not be so easy for all of them to go extinct. While the extinction of any single species of butterfly would certainly be a great loss, it would not result in such catastrophic consequences.  
+Because no organism in an ecosystem exists in isolation from other organisms, if it exists, it is not discussed in this section. Therefore, the extinction of any one species will affect other species directly or indirectly related to it, thereby causing a [butterfly effect](https://en.wikipedia.org/wiki/Butterfly_effect) that spreads along the entire ecosystem's impact chain. Even if it does not directly affect humans, it may have indirect impacts, or quantitative changes may lead to qualitative changes. The increasing number of species going extinct will bring irreparable negative impacts to humans.
+##### 3.6.1.2.Dietary Diversity
+There have been many waves of vegetarianism movements around the world. which have become extremely radical, fervently spreading the necessity of eating only vegetarian food to the public without tenability‌, and subjecting meat-eaters to moral coercion. This has sparked massive public backlash, accusing them of being anti-intellectual, hostile toward them, and blaming each other.  
+What I want to say is that there’s absolutely no need to argue over which side is right in this matter and it’s simply a matter of personal freedom of dietary choice.  
+Although a strictly vegetarian diet can lead to many problems, if one day a disaster forces humanity to eat only vegetarian food, methods and experiences that generations of vegetarians have developed to maintain health while eating only vegetarians could serve as a guide for the public and enhance human society’s resilience.  
+If either side truly wins decisively, eating only vegetarianism is considered unscientific and unhealthy by all humanity and thus completely abandoned; or vegetarianism rules humanity, legislating to protect all animals from being eaten. Both would reduce human society's ability to resist risk, and the latter could lead to widespread health problems, even leading to the belief that `plants are also life and have the right not to be eaten`, then humanity should go extinct. **The ULT Theory always stands on the side of human society's interests**, not on the side of life or wisdom. It's just that humans happen to be intelligent beings, and various measures advocated by the ULT theory, such as protecting biodiversity, are all aimed at safeguarding the interests and longevity of human society. **Pursuing the same rights as humans for other creatures is itself absurd**. The food chain is a natural law of ecosystem formation. It is only natural for high-trophic animals to prey on low-trophic organisms, and not to give up their just right just because humans have wisdom. Legislating to prevent humans from eating all meat is an anti-human act that goes against human interests. The ULT theory firmly opposes it, and of course, individuals are free to eat only vegetarian food.
+
+Besides vegetarianism and meat, various dietary habits also deserve protection and respect, such as intermittent fasting, ketogenic diet, raw food, and so on. Although cutting-edge research remains controversial, how people eat is a matter of freedom and an exploration of accumulating risk-resistant experience for human society.
+##### 3.6.1.3.Diversity of Thought
+There’s no need to elaborate on this; the ULT theory supports freedom of speech, and it is also relevant to the various reasons mentioned earlier. This ensures that humanity has a sufficient number of paths to choose from and can make practical choices based on different natural and social environments.
+##### 3.6.1.4.Diversity of Political Systems
+Even if the ULT hopes to unite and unify all humanity and establish a centralized country, this does not mean a unified political system; each region should have its own political system. Multiple dimensions should be diverse: democracy or autocracy, public ownership or private ownership, freedom or command in various fields. The combination of these dimensions forms local political systems. This helps humanity explore and find the political system best suited to the current natural and social environment, but even if the most suitable political system is found, it is still necessary to protect the diversity of political systems in various regions, allowing suitable political systems to occupy a more dominant position globally and be adopted in more places, but also to protect the minority of political systems that still exist in a few places.
+##### 3.6.1.5.Diversity of Sexual Orientation
+To ensure that all humanity achieves ultimate happiness, people should be free to choose their own sexual orientation, and their freedom of sexual orientation should be respected and protected.
+##### 3.6.1.6.Diversity of Research Directions
+Often, the richness of some research results makes other research directions seem inefficient and lacking research value.  
+For example, after penicillin was introduced, research on bacteriophages seemed to lose its research value, leading many scientists to gradually abandon their work on bacteriophages.  
+However, the emergence of superbugs caused by antibiotic abuse has left most antibiotics helpless, and people realized that phages can do something antibiotics cannot.  
+If antibiotics, as a highly effective antibacterial achievement, emerge and various antibacterial research directions continue to flourish, many humans tormented and killed by superbugs might be more easily cured and enjoy a happy life.  
+Unethical research like He Jiankui's gene-edited babies should not be completely eradicated, but should be limited to a small scale, with strict government regulation of such special research permits.  
+Often, research tends to focus on practical benefits and efficiency, but many research directions that may seem of little value are still worth exploring; humanity will always need more wisdom and a deeper understanding of the world.  
+Private capital is unlikely to do so; it can basically only be protected by government funding.
+##### 3.6.1.7.Industrial Diversity
+With the advent of CMOS image sensors, the traditional film-camera industry suffered a severe setback; even the former industry leader Kodak followed suit and gradually declined. This outcome was a natural consequence of the prevailing trends.  
+Although it is indeed necessary to phase out outdated productive forces and technologies for the sake of efficiency, this phase-out should apply only to the vast majority; it remains necessary to protect the few remaining obsolete industries.  
+If we always only have the most advanced and efficient products, we will lose the ability to handle certain special application scenarios, and certain seemingly outdated categories will have environmental resilience in space, extreme temperatures, seabeds, and other special environments that current most efficient products cannot match.  
+In a highly developed productive environment, offering people more expensive and less efficient yet uniquely different—such as film cameras—outdated products helps them pursue their own unique happiness.  
+This can basically only be protected through government funding as well.
+#### 3.6.2.Protecting Diversity But Avoiding privilege
+We sacrifice little efficiency for diversity, gaining invaluable risk resistance and a path to happiness for human society, which is very cost-effective.  
+However, this should be done within reason; we cannot blindly sacrifice efficiency and other factors in the name of protecting diversity.
+
+We cannot ban people from eating all meat in the name of protecting biodiversity.  
+Nor can we, in the name of protecting sexual orientation diversity and freedom, grant absurd privileges to sexual minorities as the U.S. Democratic Party has done. Such as allowing teachers to incite emotionally immature students to undergo gender transition while stripping intervening guardians of their parental rights; permitting a minority to monopolize restrooms intended for the vast majority; or allowing biologically male individuals who identify as women to commit rape with impunity, and so on. These privileges are so heinous that their evils are too numerous to list. Protecting diversity in sexual orientation simply requires granting them equality, freedom, and respect.  
+Nor should most funding be allocated to inefficient directions in order to protect research diversity.  
+Nor should we, in the name of protecting industrial diversity, allow a small number of people engaged in outdated industries to receive salaries far exceeding what is socially reasonable. Although government funding are the only way to provide such protection, we should determine the salary levels for other jobs with similar work intensity and entry barriers, take the mode, and set the salaries slightly below that level. In this way, there will still be people willing to do this work, though they won’t earn as much as those in more advanced and efficient industries. If the government only focuses heavily on protection while offering salaries far beyond the socially reasonable level, and since protecting industrial diversity does not require much output, such jobs will not be abundant, resulting in scarce, high-paying jobs that can easily be alienated into positions only for those with connections and good births. This not only wastes taxpayers' money but is also detrimental to social fairness.
+### 3.7.Ensure Protection Rather Than Going on Strike
+Strikes are a form of struggle in which the working class stops working to resist exploitation and oppression in the struggle for power.  
+Its earliest recorded origins date back to the ancient Egyptian civilization of the 12th century B.C.  
+For thousands of years, it has been an effective means of struggle for workers and the enslaved classes to fight for their rights, and it has secured many rights for the general public that they were rightfully entitled to.  
+Throughout the vast expanse of history, continuously promoting society toward the ideal of fairness and justice.
+
+However, this is not a reasonable method of distribution; the imperfect systems of the past and the relatively backward level of productive forces left people with almost no choice.  
+Strikes, a highly successful movement, has nearly completed its historical mission. In the ULT theory, which regards the stability and security of human society as paramount, the working class (and the surplus labor in later generations) should not be forced to fight for their power through struggle as before, but should institutionalize the rights and protections that the working class and the unemployed deserve as human beings.  
+Under the theoretical framework of the ULT, the rights and interests of the people do not require nor permit such unconventional and extreme methods to be fought for; rather, even those who do not actively fight for them should be able to obtain their rightful entitlements as fairly as possible.  
+Of course, the public still has the right to fight for its legitimate interests, but it should do so in a more moderate manner.
+
+Although the strikes are unreasonable, they are very effective, so why must them be banned?  
+The vast majority of things are not perfect at first; often, the objective conditions for them to be perfect simply do not exist. Nevertheless, we should also promote their rationalization at the right and appropriate time.  
+Strikes are essentially distribution by making a fuss. The more people in an industry or position cause fusses, the greater the social losses caused by the stoppage, making the strike more likely to succeed, which leads to unreasonable distribution trends.  
+There are many examples to list; see the appendix [Unreasonable Distribution Caused by Strikes](#a2unreasonable-distribution-caused-by-strikes) for details.
+
+Furthermore, in the coming AI era, while AI cannot completely replace human labor, its inherent unique cost advantage will still cause the vast majority of people to lose the value of being exploited.  
+In this situation, a strike by ordinary people won't solve anything.  
+As the majority, unemployed ordinary people need social security transfers brought by the system, not to pray for the very few who still have exploited value to strike for the benefit of the masses, nor for the capitalists who have long since gone to Mars—whose output mostly comes from AI automation devices—to respond to strikes that have no impact on the masses.  
+For the sake of long-term happiness for the general public, please support the efforts of the LUT as soon as possible so that we can work together to build the ideal human society.
+
+The benefits of not having strikes can be seen in China, where strikes are relatively rare.  
+There is no large-scale strike causing shortage of certain products and services that the general public urgently needs.  
+For example, a strike by South Korean doctors could lead to the deterioration of many patients' conditions or even their deaths.  
+For example, strikes in communications and power systems can seriously endanger the safety, production, and convenience of the entire region.
+
+Institutionalizing the protection of workers' rights could draw on the experience of the European Union to a limited extent.  
+The entire supply chain requires that workers' rights be protected at every stage; otherwise, entities will be barred from participating in the supply chain.
+### 3.8.Trying Gene Therapy
+In 2018, Chinese scientist He Jiankui announced the birth of the world’s first gene-edited babies with HIV immunity, sparking massive ethical controversy worldwide.  
+He was a pioneer of gene-edited babies, but was imprisoned for violating human ethics and the law.  
+At the time, I was still in high school, and I felt that a scientific pioneer shouldn't be treated that way.
+
+At the time, I thought that the development of human society, especially the development of medicine, would free humans from natural selection, and that genetic-related diseases that would inevitably lead to death when society was not yet developed enough would no longer necessarily cause death or leave no descendants.  
+Natural selection has been replaced by social selection; whether a person can more easily achieve prosperity and leave descendants no longer depends on their ability to adapt to the natural world, but rather on the extent to which society needs them. Even those who have not acquired much knowledge can outearn professionals who have mastered vast amounts of advanced knowledge that is not in high demand by society.  
+Or perhaps one is through the family's strong heritage that the one is easier to adapt to society, which is not necessarily related to one's natural adaptability.  
+Under these circumstances, individual humans and the genes they carry are subject to almost no natural selection; however, genetic mutations are widespread and generally do more harm than good. As a result, over time, the human gene pool will deteriorate, and humans will on average become more vulnerable, more prone to disease, more nearsighted, less intelligent, and so on.  
+Therefore, humanity needs to overcome ethical obstacles and develop gene therapy to avoid the crisis of gene pool decline.
+
+That said, now I actually think He Jiankui deserved what he deserved.  
+He was indeed a pioneer in this field, but not because he and his team possess world-leading technology in this area.  
+Rather, it was because he dared break the taboo and took the initiative while other teams were still waiting for compliance.  
+However, nothing is necessarily good or bad. Although he bravely overcame ethical obstacles first, he did trigger the legal red line at the time, and certainly deserved it.  
+Special technologies like this must be regulated and cannot escape official oversight. For specific reasons, refer to chapter [Strict Regulation of Technologies that Pose Significant Potential Risks to Human Society](#34strict-regulation-of-technologies-that-pose-significant-potential-risks-to-human-society).
+
+Why is this chapter called `Trying Gene Therapy` instead of `Comprehensively Advancing Gene Editing`?  
+Because this is a technology with enormous risks in itself, it should be approached with utmost caution.  
+We cannot ignore that the current genome is relatively adaptive formed by billions of years of natural selection, and gene **therapy** should only be voluntarily administered to individuals carrying certain very bad genes when there is sufficient evidence and necessity, prioritizing replacement with the most common of healthy alleles rather than the best alleles.  
+Instead of blindly and arbitrarily replacing genes with natural ones that appear better in the short term or artificially edited ones. Such haphazard and unregulated gene **editing** could pose enormous potential risks.  
+Every living organism is an extremely complex, interlinked, and finely balanced chemical oscillatory machine. Each gene does not act alone; gene interaction and multi-gene inheritance are very common, and arbitrary gene editing can cause significant hidden side effects. This is why it is important to prioritize using major natural normal genes.  
+haphazard replacement would also cause certain genes that appear beneficial to rapidly become dominant in the human gene pool, thereby causing our gene pool to lose its diversity and consequently its ability to withstand risks.  
+Until gene editing becomes universal, its haphazard use is likely to lead to severe inequality: those with greater wealth will be able to freely create perfect offspring and discard failed experiments, while ordinary people will be powerless to do anything about it.
+
+Of course, the previous paragraph is not dogma.  
+At present, it appears that life is more efficient than human-made industrial products in a great many ways.  
+Perhaps in the not-too-distant future, human society will have gained a thorough understanding of the fundamental principles of life functioning on Earth.  
+By then, we might be able to write code to program genes and compile the code into base pair sequences.  
+At that time, it’s possible that the phones and computers people use, the cars they drive, the clothes they wear, the medications they inject, the houses they live in, their furniture and appliances, the pets they keep, and so on, could all be programmed organisms.  
+Of course, it will still need to be standardized and regulated.
 ## Appendix A: Examples
 ### A.1.Soviet Nuclear Submarine in the Cuban Missile Crisis
 During the Cuban Missile Crisis in the Cold War, the United States and the Soviet Union began a high-risk military confrontation.  
@@ -474,3 +589,32 @@ There are several very high risk points in the process as follows:
 4. Although the three decision-makers aboard the nuclear submarine prevented a nuclear war that would have destroyed mankind, the more than 80 crew members who eventually returned to the Soviet Union were all discharged from the military, and the first officer ultimately chose to take his own life. demonstrating that the Soviet Union’s internal policy toward surrender and compromise was one of severe repression, and that decisions made by the leadership would result in collective punishment of ordinary crew members who had no decision-making authority. Under such circumstances, the decision-maker's decision will be involuntary in many cases, and even reasonable decisions may be overturned from the bottom up.
 
 It can be seen that the result of no nuclear war breaking out in the end is the result of the multiplication of many small probabilities. Perhaps in most parallel universes in quantum mechanics, mankind has long been destroyed by nuclear war.
+### A.2.Unreasonable Distribution Caused by Strikes
+#### A.2.1.The Establisher-Maintainer Model
+For quite a few systems, the staff behind them can generally be divided into two categories: establishers and maintainers.  
+Establishers include software designers and developers, or road and bridge designers and construction teams, as well as designers of military systems and facilities.  
+Maintainers include O&M engineers, toll collectors or security guards, who open and close roads and bridges, or personnel operating facilities within a military system.
+Generally speaking, the establishers are responsible only for the initial establishment and subsequent repairs and complex maintenance, while the maintainers are responsible for the operation and basic maintenance of a system throughout its entire lifecycle.  
+Strikes by establishers only affect the delivery of increments, while strikes by maintainers threaten the normal functioning of the entire stock.  
+For example, software system establishers' strike only affect the design and development of new features and bug fixes, while maintainers' strike directly impact the normal operation of the entire software system.  
+However, the most valuable and challenging part of a system is often its establishment work. Its maintenance tasks are usually less technical, with many more personnels who are competent. If a software is written very well, the barrier to entry for using it is very low.  
+But strikes by maintainers have a greater impact and are easier to gain rights, whereas strikes by establishers who work harder and contribute more are harder to be taken seriously due to their smaller impact.  
+These would cause the distribution pattern to evolve in an unreasonable direction.
+#### A.2.2.The Strike-Inflation Cycle
+The success of a strike will lead to increased wages in the industry. Even if workers in other industries think the pay is reasonable, they may still feel out of kilter and wonder why they won't raise wages just because they don't make a fuss, so they tend to strike to raise wages.  
+In this way, strikes spread like a chain reaction to all industries within the economic cycle.  
+Eventually, most industries raised wages, but companies often pass the increased pay onto the prices of their products, causing most goods to rise in price—this is inflation.  
+In the end, everyone’s pay went up over the course of the year, but it seems that purchasing power didn’t increase.  
+This only adds unnecessary turmoil and instability to society.
+#### A.2.3.The Lament of The Dedicated Workers
+Strikes negotiate better labor pay through their potential destruction and impact as leverage.  
+However, some dedicated or introverted individuals do not want to disrupt the results or harmony of their work, so they choose not to strike.  
+Resources available for allocation are limited; strikers receive unplanned additional allocations from companies, so companies cut spending elsewhere to keep them less deviating from the plan.  
+Pay raises originally intended for non-striking workers may consequently be removed from the schedule or postponed.  
+This puts those who work diligently and without causing any fuss at a disadvantage.
+#### A.2.4.The Revelry of The Hijacker
+The more potentially destructive the strike, the greater the bargaining chips in negotiations.  
+If strikes are permitted by the system, then those potentially destructive or even minimally contributory jobs, such as those who manage the switches of city's power system,  
+They might recklessly hijack their jobs to threaten society and claim unreasonable wages.  
+A job is just to operate a simple switch, but that switch is important enough that the one can get paid by hijacking and even secure the position.  
+Simply because of the indulgence of the system, the one won’t lose the job for going on strike, so he can act without any restraint.

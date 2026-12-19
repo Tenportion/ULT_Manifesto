@@ -1,6 +1,6 @@
 # ULT Manifesto Preface
 [![](https://img.shields.io/badge/AI-unused-green)](#ult-manifesto-preface)
-[![](https://img.shields.io/badge/translated-75.57%25-yellow)](#ult-manifesto-preface)
+[![](https://img.shields.io/badge/translated-100%25-green)](#ult-manifesto-preface)
 [![](https://img.shields.io/github/issues-raw/Tenportion/ULT_Manifesto)](https://github.com/Tenportion/ULT_Manifesto/issues)
 ## Other Languages
 * [简体中文](./readme.md)
@@ -21,9 +21,7 @@ This book will elaborate on this theory.
 
 In short, **if humankind is not united, we will eventually be ruined by civil war.**
 
-**[link to main text](./ULT_Manifesto_en.md)**
-
-Branch master need more time to be updated. Please see branch develop for the latest undetermined content.
+**[Main Text Entry Point](./ULT_Manifesto_en.md)**
 
 This book is divided into three parts, unity, stability maintenance and optimization.  
 **Unity** is indispensable, otherwise we will surely be ruined by civil war.  
