@@ -21,7 +21,7 @@ This book will elaborate on this theory.
 
 In short, **if humankind is not united, we will eventually be ruined by civil war.**
 
-**[link to main text](./ULT_Manifesto_en.md)**
+**[Main Text Entry Point](./ULT_Manifesto_en.md)**
 
 This book is divided into three parts, unity, stability maintenance and optimization.  
 **Unity** is indispensable, otherwise we will surely be ruined by civil war.  
