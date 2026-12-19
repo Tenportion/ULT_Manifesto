@@ -593,6 +593,7 @@ It can be seen that the result of no nuclear war breaking out in the end is the 
 #### A.2.1.The Establisher-Maintainer Model
 For quite a few systems, the staff behind them can generally be divided into two categories: establishers and maintainers.  
 Establishers include software designers and developers, or road and bridge designers and construction teams, as well as designers of military systems and facilities.  
+Maintainers include O&M engineers, toll collectors or security guards, who open and close roads and bridges, or personnel operating facilities within a military system.
 Generally speaking, the establishers are responsible only for the initial establishment and subsequent repairs and complex maintenance, while the maintainers are responsible for the operation and basic maintenance of a system throughout its entire lifecycle.  
 Strikes by establishers only affect the delivery of increments, while strikes by maintainers threaten the normal functioning of the entire stock.  
 For example, software system establishers' strike only affect the design and development of new features and bug fixes, while maintainers' strike directly impact the normal operation of the entire software system.  
